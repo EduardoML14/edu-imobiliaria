@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -21,8 +22,8 @@
         <section id="tela-login" class="row justify-content-center">
             <div class="col-md-6 col-lg-4">
                 <form id="form-login" class="info-box mt-4">
-                    <h1 class="h4 mb-1"><i class="bi bi-lock"></i> Área do corretor</h1>
-                    <p class="text-secondary small">Acesso restrito para cadastrar e editar os imóveis do site.</p>
+                    <h1 class="h4 mb-1"><i class="bi bi-lock"></i> Acesso do corretor</h1>
+                    <p class="text-secondary small">Entre para gerenciar os imóveis anunciados no site.</p>
                     <label for="senha" class="form-label">Senha</label>
                     <input type="password" id="senha" class="form-control mb-3" autocomplete="current-password" required>
                     <button type="submit" class="btn btn-primario w-100">Entrar</button>
@@ -34,13 +35,13 @@
         <!-- Painel (aparece depois do login) -->
         <section id="painel" class="d-none">
             <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
-                <h1 class="h3 mb-0">Painel do corretor</h1>
+                <h1 class="h3 mb-0">Gerenciamento de imóveis</h1>
                 <button id="sair" class="btn btn-outline-secondary btn-sm"><i class="bi bi-box-arrow-right"></i> Sair</button>
             </div>
 
             <div class="d-flex justify-content-between align-items-center mb-3">
                 <p class="text-secondary mb-0" id="total-imoveis"></p>
-                <button class="btn btn-edu" id="novo-imovel"><i class="bi bi-plus-lg"></i> Novo imóvel</button>
+                <button class="btn btn-edu" id="novo-imovel"><i class="bi bi-plus-lg"></i> Cadastrar imóvel</button>
             </div>
             <div class="table-responsive info-box p-0">
                 <table class="table table-hover align-middle mb-0">
@@ -64,7 +65,7 @@
         <div class="modal-dialog modal-lg modal-dialog-scrollable">
             <form class="modal-content" id="form-imovel" novalidate>
                 <div class="modal-header">
-                    <h2 class="modal-title h5" id="titulo-modal">Novo imóvel</h2>
+                    <h2 class="modal-title h5" id="titulo-modal">Cadastrar novo imóvel</h2>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
                 </div>
                 <div class="modal-body">
@@ -137,7 +138,7 @@
                             <div id="imagens-atuais" class="d-flex flex-wrap gap-2"></div>
                         </div>
                         <div class="col-12">
-                            <label for="imagens" class="form-label">Adicionar fotos <small class="text-secondary">(até 10, máx. 5 MB cada)</small></label>
+                            <label for="imagens" class="form-label">Enviar fotos <small class="text-secondary">(até 10, máx. 5 MB cada)</small></label>
                             <input type="file" id="imagens" class="form-control" accept="image/*" multiple>
                         </div>
                     </div>
